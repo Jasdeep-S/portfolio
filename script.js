@@ -27,7 +27,7 @@ const projects = [
   {
     name: "portfolio-site",
     description: "the site you're on: a portfolio that contains everything I'm working on.",
-    github: "",
+    github: "https://github.com/Jasdeep-S/portfolio",
     year: "2025",
   },
   {
